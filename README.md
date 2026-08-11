@@ -1,60 +1,72 @@
+# Commerce
+
 ## Introduction
-**Comerce** is my proyect what i am using spring boot with microservice architecture.
-But now only the back-end is present in the proyect but i will create the front-end in the next update.
+
+**Commerce** is a personal project built with Spring Boot using a microservice architecture.
+
+Currently, only the backend is implemented.
 
 ## Services
-* **MySQL** <p>
-   * Host: localhost <p>
-   * Port: 3306
 
-* **Configuration** <p>
-  * Host: localhost <p>
-  * Port: 8888  <p>
-  * Microservice name: microservice-config
+- **MySQL**
+  - Host: localhost
+  - Port: 3306
 
-* **Eureka** <p>
-  * Host: localhost  <p>
-  * Port: 8761  <p>
-  * Microservice name: microservice-eureka
+- **Configuration**
+  - Host: localhost
+  - Port: 8888
+  - Microservice name: microservice-config
 
-* **Gateway** <p>
-  * Host: localhost  <p>
-  * Port: 8080  <p>
-  * Microservice name: microservice-gateway
+- **Eureka**
+  - Host: localhost
+  - Port: 8761
+  - Microservice name: microservice-eureka
 
-* **Client** <p>
-  * Host: localhost  <p>
-  * Port: 8090  <p>
-  * Microservice name: microservice-client  <p>
-  * MySQL: microservice-clients
+- **Gateway**
+  - Host: localhost
+  - Port: 8080
+  - Microservice name: microservice-gateway
 
-* **Product** <p>
-  * Host: localhost  <p>
-  * Port: 8091  <p>
-  * Microservice name: microservice-product  <p>
-  * MySQL: microservice-products
+- **Client**
+  - Host: localhost
+  - Port: 8090
+  - Microservice name: microservice-client
+  - MySQL database: microservice-clients
 
-* **Order** <p>
-  * Host: localhost  <p>
-  * Port: 8092  <p>
-  * Microservice name: microservice-orderservice  <p>
-  * MySQL: microservice-orderservices
+- **Product**
+  - Host: localhost
+  - Port: 8091
+  - Microservice name: microservice-product
+  - MySQL database: microservice-products
 
-## End Points
-**Clients** <p>
-* ```localhost:8090/api/clients/create | To create a new client```
-* ```localhost:8090/api/clients/all | To get all clients```
-* ```localhost:8090/api/clients/search/{id} | To get a specific client```
+- **Order**
+  - Host: localhost
+  - Port: 8092
+  - Microservice name: microservice-orderservice
+  - MySQL database: microservice-orderservices
 
-**Products** <p>
-* ```localhost:8091/api/products/create | To create a new product```
-* ```localhost:8091/api/products/all | To get all products```
-* ```localhost:8091/api/products/search/{id} | To get a specific product```
-* ```localhost:8091/api/products/update/{id} | To update a specific product```
+## Endpoints
 
-**Clients** <p>
-* ```localhost:8092/api/orders/create | To create a new order```
-* ```localhost:8092/api/orders/all | To get all orders```
-* ```localhost:8092/api/orders/search/{id} | To get a specific order```
-* ```localhost:8092/api/orders/user/{id} | To get all product from user```
+**Clients**
 
+- `POST localhost:8090/api/clients/create` — Create a new client
+- `GET localhost:8090/api/clients/all` — Get all clients
+- `GET localhost:8090/api/clients/search/{id}` — Get a specific client
+
+**Products**
+
+- `POST localhost:8091/api/products/create` — Create a new product
+- `GET localhost:8091/api/products/all` — Get all products
+- `GET localhost:8091/api/products/search/{id}` — Get a specific product
+- `PUT localhost:8091/api/products/update/{id}` — Update a specific product
+
+**Orders**
+
+- `POST localhost:8092/api/orders/create` — Create a new order
+- `GET localhost:8092/api/orders/all` — Get all orders
+- `GET localhost:8092/api/orders/search/{id}` — Get a specific order
+- `GET localhost:8092/api/orders/user/{id}` — Get all orders for a specific user
+
+## About
+
+This is my first project using Spring Boot with a microservice architecture.
