@@ -21,7 +21,9 @@ public class Client {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    private Long authId;
     private String name;
+    private String surnames;
     private String email;
-    private String phone;
+    private Long phone;
 }
